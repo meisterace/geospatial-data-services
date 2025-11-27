@@ -1,7 +1,7 @@
 
 
 ## Project Title and Description
-**SERVICES_SQUIRREL_GEOJSON_JWT** is a service-oriented application designed to manage and interact with geographical data in GeoJSON format. The project primarily focuses on securing the API endpoints using JWT (JSON Web Tokens) and providing utility functions for handling geographical data operations efficiently.
+**GDS** is a service-oriented application designed to manage and interact with geographical data in GeoJSON format. The project primarily focuses on securing the API endpoints using JWT (JSON Web Tokens) and providing utility functions for handling geographical data operations efficiently.
 
 ## Features
 - **JWT Authentication**: The application secures all access to its resources with JWT authentication, ensuring that only authorized users can access sensitive endpoints.
